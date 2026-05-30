@@ -1,0 +1,11 @@
+node_modules
+dist
+.DS_Store
+
+# Env (keep example)
+.env
+.env.*
+!.env.example
+
+# Certificados HTTPS locales
+*.pem
